@@ -75,18 +75,18 @@ On PowerShell, use `Copy-Item .env.example .env.local`.
 
 ```env
 # Public configuration only. Never put credentials here.
-NEXT_PUBLIC_NAME=John Kipruto
-NEXT_PUBLIC_GITHUB=https://github.com/John-Kipruto
+NEXT_PUBLIC_NAME=
+NEXT_PUBLIC_GITHUB=
 NEXT_PUBLIC_EMAIL=
 NEXT_PUBLIC_LINKEDIN=
-NEXT_PUBLIC_LEDGERBANK_LIVE=http://localhost:3200
+NEXT_PUBLIC_LEDGERBANK_LIVE=
 NEXT_PUBLIC_LEDGERBANK_REPO=
-NEXT_PUBLIC_TENANTFLOW_LIVE=http://localhost:3300
+NEXT_PUBLIC_TENANTFLOW_LIVE=
 NEXT_PUBLIC_TENANTFLOW_REPO=
-NEXT_PUBLIC_DOCINTEL_LIVE=http://localhost:3400
+NEXT_PUBLIC_DOCINTEL_LIVE=
 NEXT_PUBLIC_DOCINTEL_REPO=
 
-NEXT_PUBLIC_FLEETTRACK_LIVE=http://localhost:3500
+NEXT_PUBLIC_FLEETTRACK_LIVE=
 NEXT_PUBLIC_FLEETTRACK_REPO=
 ```
 
@@ -115,16 +115,6 @@ npm run build
 ## 🚀 <a id="deployment"></a>Deployment
 
 Import the portfolio into Vercel as a Next.js project, set the public environment variables above, and redeploy whenever build-time values change. The site can run independently of all four project APIs.
-
-## 🚧 <a id="project-status"></a>Project Status
-
-Browser simulations use synthetic data and are not connected to the live APIs. The portfolio is deployed on Vercel; the exact public URL is not specified here.
-
-Full dependency-backed builds and end-to-end deployment were not verified during initial assembly. Run the tests and validate the deployed flows before treating this as a public demo.
-
-## 🖼️ <a id="assets"></a>Assets
-
-The hero image is a conceptual product illustration, not a captured application screenshot. Place the previously generated `john_kipruto_tech_portfolio.png` in `assets/readme/` in the repository. Replace it with real screenshots when available.
 
 ## 👨‍💻 <a id="author"></a>Author
 
